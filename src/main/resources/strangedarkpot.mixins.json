@@ -1,0 +1,12 @@
+{
+  "package": "com.sakurafuld.strangedarkpot.mixin",
+  "refmap": "yami.refmap.json",
+  "mixins": [
+  ],
+  "server": [
+  ],
+  "client": [
+    "ClientLanguageMixin",
+    "ForgeHooksClientMixin"
+  ]
+}
